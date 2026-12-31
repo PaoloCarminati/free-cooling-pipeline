@@ -1,0 +1,17 @@
+# Data contract of the table "weather_hourly" (silver layer).
+# It states what users of the table can expect. If a rule is broken, the pipeline stops.
+
+dataset: weather_hourly
+description: Hourly outdoor temperature for the selected Italian cities
+source: Open-Meteo Historical Weather API (ERA5 model)
+owner: Repository owner
+refresh: On request, one file per city and year
+time_zone: UTC
+
+columns:
+  city: {type: VARCHAR, description: City name, required: true}
+  observed_at: {type: TIMESTAMP, description: Start of the hour (UTC), required: true}
+  temperature_c: {type: DOUBLE, description: Air temperature at 2 metres (°C), required: true, minimum: -30, maximum: 50}
+
+unique_key: [city, observed_at]
+complete_hours: true  # every city must have every hour of every year

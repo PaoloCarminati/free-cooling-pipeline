@@ -1,0 +1,22 @@
+# Everything that can be changed without touching the code
+
+years: [2021, 2022, 2023, 2024, 2025]
+
+# Outdoor temperature (°C) at or below which free cooling is considered possible.
+# These values are project assumptions: change them and run the pipeline again.
+thresholds:
+  strict: 18
+  base: 22
+  relaxed: 27
+
+cities:
+  - {name: Bolzano, latitude: 46.50, longitude: 11.35}
+  - {name: Turin, latitude: 45.07, longitude: 7.69}
+  - {name: Milan, latitude: 45.46, longitude: 9.19}
+  - {name: Bologna, latitude: 44.49, longitude: 11.34}
+  - {name: Florence, latitude: 43.77, longitude: 11.26}
+  - {name: Rome, latitude: 41.90, longitude: 12.50}
+  - {name: Naples, latitude: 40.85, longitude: 14.27}
+  - {name: Bari, latitude: 41.12, longitude: 16.87}
+  - {name: Cagliari, latitude: 39.22, longitude: 9.12}
+  - {name: Palermo, latitude: 38.12, longitude: 13.36}

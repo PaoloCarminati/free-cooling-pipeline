@@ -1,0 +1,8 @@
+check,problems
+columns and types match the contract,0
+city is always present,0
+observed_at is always present,0
+temperature_c is always present,0
+temperature_c is between -30 and 50,0
+"no duplicates on city, observed_at",0
+every city has every hour,0
